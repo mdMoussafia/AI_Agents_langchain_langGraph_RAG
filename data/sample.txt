@@ -1,0 +1,26 @@
+Intelligence Artificielle et Agents Autonomes
+
+L'intelligence artificielle (IA) connaît une révolution avec l'émergence des agents autonomes.
+Un agent IA est un système capable de percevoir son environnement, prendre des décisions et agir
+de manière autonome pour atteindre des objectifs définis.
+
+LangChain est un framework open-source qui facilite le développement d'applications basées sur
+les grands modèles de langage (LLM). Il fournit des abstractions pour créer des chaînes de
+traitement, des agents et des systèmes de récupération d'information (RAG).
+
+LangGraph est une extension de LangChain qui permet de créer des workflows d'agents sous forme
+de graphes. Il offre un contrôle précis sur le flux d'exécution, la gestion de l'état et les
+points de contrôle humains (Human-in-the-Loop).
+
+Le RAG (Retrieval-Augmented Generation) est une technique qui combine la recherche d'information
+dans une base de connaissances avec la génération de texte par un LLM. Cela permet au modèle de
+répondre à des questions en se basant sur des documents spécifiques plutôt que sur ses seules
+connaissances pré-entraînées.
+
+Un agent RAG agentique va plus loin : il décide lui-même quand chercher dans la base documentaire,
+quand reformuler une requête, et quand la réponse est suffisamment complète pour être renvoyée
+à l'utilisateur. Cette approche améliore considérablement la pertinence des réponses.
+
+Les middlewares dans le contexte des agents IA permettent d'ajouter des couches de traitement
+intermédiaire : validation des entrées (Guardrails), gestion des erreurs d'outils, sélection
+dynamique du modèle, et intervention humaine (Human-in-the-Loop).
